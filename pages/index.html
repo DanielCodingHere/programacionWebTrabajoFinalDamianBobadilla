@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wiki acerca del juego The Binding of Isaac: Rebirth ">
+    <meta name="keywords" content="Isaac,the binding of isaac , Isaac rebirth">
+    <meta name="author" content="Damián Bobadilla">
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="shortcut icon" href="../img/isaac.png">
+    <link rel="stylesheet" href="../fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="../fontawesome/css/brands.min.css">
+    <title>The Binding of Isaac: Rebirth Wiki</title>
+</head>
+
+<body>
+    <header>
+        <!-- navbar mobile -->
+        <nav class="navbarMobile">
+            <button class="menuBoton" onclick=turnDesplegable(true)>
+                <img src="../img/keyGold.webp" alt="Logo" class="logoMobile">
+            </button>
+        </nav>
+        <div class="contenedorTitulo"> <!-- El título de la wiki, dentro de un div para que esten juntos con flex-->
+            <a href="../pages/index.html"><img src="../img/isaacLogo.webp" alt="isaacLogo" class="logo"></a>
+            <h1 class="titulo">The Binding of Isaac: Rebirth Wiki</h1>
+        </div>
+        <nav class="navbarPc">
+            <ul class="navegador"> <!--navegador con lista no ordenada, estándar-->
+                <li><a href="../pages/index.html">Home</a></li>
+                <li><a href="../pages/personajes.html">Personajes</a></li>
+                <li><a href="../pages/habitacionDelTesoro.html">Habitación del Tesoro</a></li>
+                <li><a href="../pages/recolectables.html">Recolectables</a></li>
+                <li><a href="../pages/tienda.html">Tienda</a></li>
+                <li><a href="../pages/jefeFinal.html">Jefe Final</a></li>
+            </ul>
+        </nav>
+        <div id="fondoOscuro" class="navbarCerrado"></div>
+        <div id="opcionesMobile" class="navbarCerrado">
+            <div class="closeContainer">
+                <button id="close" onclick=turnDesplegable(false)>X
+                </button>
+            </div>
+            <ul class="navegador">
+                <li><a href="../pages/index.html">Home</a></li>
+                <li><a href="../pages/personajes.html">Personajes</a></li>
+                <li><a href="../pages/habitacionDelTesoro.html">Habitación del Tesoro</a></li>
+                <li><a href="../pages/recolectables.html">Recolectables</a></li>
+                <li><a href="../pages/tienda.html">Tienda</a></li>
+                <li><a href="../pages/jefeFinal.html">Jefe Final</a></li>
+            </ul>
+        </div>
+    </header>
+    <div class="mainYPublicidad"> <!--necesitaba que el main esté al lado del aside, por eso les hice su propia clase-->
+        <main>
+            <article>
+                <h2>Gameplay</h2>
+                <p>El gameplay del juego consiste en un shooter RPG generado aleatoriamente, cuyo objetivo es completar
+                    las distintas habitaciones derrotando a los
+                    enemigos
+                    del juego sin que te ataquen, hasta llegar a la habitación del jefe, el cual al ser derrotado, nos
+                    dará
+                    un item de la Habitación del Tesoro y se abrirá una trampilla al siguiente piso. Cada piso tiene
+                    enemigos con más
+                    durabilidad y
+                    en mayor número.
+                    <br>
+                    En cada habitación que completes se te dará una recompensa de un recolectable por completarla, que
+                    puede
+                    variar entre distintos <a href="../pages/recolectables.html">Recolectables</a>:
+                <ul> <!-- quedaba mejor estéticamente para visualidad lso distintos outcomes-->
+                    <li class="moneda">1-3 monedas (30%)</li>
+                    <li class="corazon">1 corazón rojo (10%)</li>
+                    <li class="llave">1 llave (15%)</li>
+                    <li class="bomba">1 bomba (15%)</li>
+                    <li class="nada">Nada (30%)</li>
+                </ul>
+                </p>
+            </article>
+            <hr>
+            <article>
+                <h2>Objetivo</h2>
+                <p>
+                    Tras haber pasado ya 6 pisos, deberás de enfrentarte al <a href="../pages/jefeFinal.html">Jefe
+                        Final</a>, tras haberlo derrotado, en vez
+                    de
+                    una trampilla, aparecerá un gran cofre dorado, el cual al entrar, una figura monstruosa te agarrará
+                    y habrás ganado la partida.
+                </p>
+            </article>
+            <hr>
+            <article>
+                <h2>Personajes</h2>
+                <!--La utilizacion de hiperlinks en texto normal es lo que más caracteriza a una web tipo wiki-->
+                <p>
+                    Hay 3 personajes jugables dentro de The Binding of Isaac: Rebirth, cada uno con distintas
+                    estadísticas,
+                    de los cuales en el juego base solo 1 (<a href="../pages/personajes.html">Isaac</a>) está
+                    desbloqueado naturalmente al principio de la
+                    aventura.
+                    <br>
+                    Los otros 2 personajes (<a href="../pages/personajes.html">Cain</a> y <a
+                        href="../pages/personajes.html">Magdalene</a>) deberán de ser desbloqueados bajo condiciones
+                    específicas
+                    de
+                    cada uno, las cuales son referencias bíblicas a los personajes de los que se originan.
+
+                </p>
+            </article>
+        </main>
+        <aside> <!--Noticias sobre la comunidad del juego-->
+            <h3>Isaac llegó a la Switch 2! A partir del 24 de noviembre</h3>
+            <img class="anuncio1" src="../img/isaacPublicidad1.png" alt="isaacPublicidad1">
+            <hr>
+            <h3>Llegaron los plushies de Isaac! Compralos a solo 50 U$D</h3>
+            <img class="anuncio2" src="../img/isaacPublicidad2.png" alt="isaacPublicidad2">
+        </aside>
+    </div>
+    <footer>
+        <div class="footerTitulo">
+            <a href="../pages/index.html"><img src="../img/isaacLogo.webp" alt="isaacLogo" class="logo"></a>
+            <h1 class="titulo">The Binding of Isaac: Rebirth Wiki</h1>
+        </div>
+        <div class="footerInfo">
+            <h2 class="titulo">Siguenos en nuestras redes</h2>
+            <div class="contacto">
+                <a href="https://x.com/edmundmcmillen">
+                    <p class="icono"><i class="fa-brands fa-x-twitter"></i></p>
+                </a>
+                <a href="https://www.youtube.com/@souldescen">
+                    <p class="icono"><i class="fa-brands fa-youtube"></i></p>
+                </a>
+                <a href="https://www.instagram.com/officaledmundmcmillen">
+                    <p class="icono"><i class="fa-brands fa-square-instagram"></i></p>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="../javascript/index.js"></script>
+
+</html>

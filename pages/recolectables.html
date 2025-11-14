@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wiki acerca del juego The Binding of Isaac: Rebirth ">
+    <meta name="keywords" content="Isaac,the binding of isaac , Isaac rebirth">
+    <meta name="author" content="Damián Bobadilla">
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="shortcut icon" href="../img/isaac.png">
+    <link rel="stylesheet" href="../fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="../fontawesome/css/brands.min.css">
+    <title>Recolectables</title>
+</head>
+
+<body>
+    <header>
+        <!-- navbar mobile -->
+        <nav class="navbarMobile">
+            <button class="menuBoton" onclick=turnDesplegable(true)>
+                <img src="../img/keyGold.webp" alt="Logo" class="logoMobile">
+            </button>
+        </nav>
+        <div class="contenedorTitulo"> <!-- El título de la wiki, dentro de un div para que esten juntos con flex-->
+            <a href="../pages/index.html"><img src="../img/isaacLogo.webp" alt="isaacLogo" class="logo"></a>
+            <h1 class="titulo">The Binding of Isaac: Rebirth Wiki</h1>
+        </div>
+        <nav class="navbarPc">
+            <ul class="navegador"> <!--navegador con lista no ordenada, estándar-->
+                <li><a href="../pages/index.html">Home</a></li>
+                <li><a href="../pages/personajes.html">Personajes</a></li>
+                <li><a href="../pages/habitacionDelTesoro.html">Habitación del Tesoro</a></li>
+                <li><a href="../pages/recolectables.html">Recolectables</a></li>
+                <li><a href="../pages/tienda.html">Tienda</a></li>
+                <li><a href="../pages/jefeFinal.html">Jefe Final</a></li>
+            </ul>
+        </nav>
+        <div id="fondoOscuro" class="navbarCerrado"></div>
+        <div id="opcionesMobile" class="navbarCerrado">
+            <div class="closeContainer">
+                <button id="close" onclick=turnDesplegable(false)>X
+                </button>
+            </div>
+            <ul class="navegador">
+                <li><a href="../pages/index.html">Home</a></li>
+                <li><a href="../pages/personajes.html">Personajes</a></li>
+                <li><a href="../pages/habitacionDelTesoro.html">Habitación del Tesoro</a></li>
+                <li><a href="../pages/recolectables.html">Recolectables</a></li>
+                <li><a href="../pages/tienda.html">Tienda</a></li>
+                <li><a href="../pages/jefeFinal.html">Jefe Final</a></li>
+            </ul>
+        </div>
+    </header>
+    <div class="mainYPublicidad">
+        <main>
+            <div class="iconos"> <!-- Dentro de un div para que esten juntos con flex-->
+                <img class="iconosImg" src="../img/bag.webp" alt="bomb">
+                <h2>Recolectables</h2>
+            </div>
+            <article>
+                <p>Los recolectables son objetos simples que el jugador puede encontrar en casi cualquier sala de The
+                    Binding of Isaac. Incluyen monedas, llaves, bombas, corazones y baterías. Aunque no son ítems
+                    permanentes, son esenciales para progresar en el piso y acceder a salas importantes como la <a
+                        href="../pages/tienda.html">Tienda</a> o <a href="../pages/habitacionDelTesoro.html">Habitación
+                        del Tesoro</a></p>
+                <p>En The Binding of Isaac, los recolectables básicos forman el núcleo de la progresión de cada partida.
+                    Estos incluyen la llave, la moneda , el corazón y la bomba. Aunque
+                    simples, su uso correcto determina qué salas podés explorar y cómo enfrentás los desafíos del piso.
+                </p>
+                <p>La llave sirve para abrir puertas especiales como la <a href="../pages/tienda.html">Tienda</a> o la
+                    <a href="../pages/habitacionDelTesoro.html">Habitación
+                        del Tesoro</a>, además
+                    de cofres cerrados. Gestionarlas bien es importante, ya que suelen aparecer en cantidad limitada, y
+                    malgastar una llave puede impedir el acceso a mejoras clave para la run.
+                </p>
+                <p>La moneda común es el recurso económico principal. Recolectarlas permite comprar objetos, consumibles
+                    y mejoras dentro de la <a href="../pages/tienda.html">Tienda</a>. También pueden usarse en máquinas
+                    como las tragamonedas. Incluso unas pocas monedas pueden marcar la diferencia al acceder a un ítem
+                    poderoso.</p>
+                <p>El corazón restaura un punto de salud en los contenedores de vida roja del personaje. Es
+                    el recolectable de curación más básico y aparece con frecuencia, permitiendo al jugador recuperarse
+                    entre salas sin depender de efectos más raros o complejos.</p>
+                <p>La bomba básica puede usarse ofensivamente o para interactuar con el entorno. Sirve para dañar
+                    enemigos, destruir rocas especiales o romper obstáculos que
+                    bloquean recompensas. Debido a su versatilidad, incluso una sola bomba puede cambiar el rumbo de un
+                    piso.</p>
+            </article>
+        </main>
+        <aside>
+            <h3>Isaac llegó a la Switch 2! A partir del 24 de noviembre</h3>
+            <img class="anuncio1" src="../img/isaacPublicidad1.png" alt="isaacPublicidad1">
+            <hr>
+            <h3>Llegaron los plushies de Isaac! Compralos a solo 50 U$D</h3>
+            <img class="anuncio2" src="../img/isaacPublicidad2.png" alt="isaacPublicidad2">
+        </aside>
+    </div>
+    <footer>
+        <div class="footerTitulo">
+            <a href="../pages/index.html"><img src="../img/isaacLogo.webp" alt="isaacLogo" class="logo"></a>
+            <h1 class="titulo">The Binding of Isaac: Rebirth Wiki</h1>
+        </div>
+        <div class="footerInfo">
+            <h2 class="titulo">Siguenos en nuestras redes</h2>
+            <div class="contacto">
+                <a href="https://x.com/edmundmcmillen">
+                    <p class="icono"><i class="fa-brands fa-x-twitter"></i></p>
+                </a>
+                <a href="https://www.youtube.com/@souldescen">
+                    <p class="icono"><i class="fa-brands fa-youtube"></i></p>
+                </a>
+                <a href="https://www.instagram.com/officaledmundmcmillen">
+                    <p class="icono"><i class="fa-brands fa-square-instagram"></i></p>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="../javascript/index.js"></script>
+
+</html>

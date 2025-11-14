@@ -1,0 +1,512 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+/* Pagina principal */
+body {
+    background-image: url(../img/backgroundIsaacMobsIcons.jpg);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    color: aliceblue;
+    margin: 0px;
+    width: 100%;
+    height: 100%;
+}
+
+.lato-regular {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.contenedorTitulo {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5vw;
+    background-color: rgb(26, 20, 20);
+}
+
+.navbarMobile {
+    display: none;
+}
+
+#fondoOscuro {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 120vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+    opacity: 0;
+}
+
+#fondoOscuro.navbarAbierto {
+    opacity: 1;
+}
+
+#opcionesMobile {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: rgb(26, 20, 20);
+    width: 40vw;
+    height: 120vh;
+    z-index: 2;
+    transform: translateX(-110%);
+}
+
+#opcionesMobile.navbarAbierto {
+    transform: translateX(0);
+}
+
+#opcionesMobile.navbarCerrado,
+#fondoOscuro.navbarCerrado {
+    display: none;
+}
+
+#close {
+    background-color: rgb(96, 56, 41);
+    border: 0px;
+    color: white;
+    padding: 1vw;
+}
+
+.navbarPc {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navegador {
+    background-color: rgb(26, 20, 20);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.2vw;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(235, 149, 22)
+}
+
+.mainYPublicidad {
+    display: flex;
+    justify-content: space-between;
+    padding: 5vw;
+}
+
+main {
+    background-color: rgb(96, 56, 41);
+    border: 1vw solid rgb(134, 82, 65);
+    padding: 1vw;
+}
+
+
+aside {
+    padding: 2vw;
+    margin-left: 3vw;
+    background-color: rgb(26, 20, 20);
+}
+
+.anuncio1 {
+    width: 26vw;
+}
+
+.anuncio2 {
+    width: 26vw;
+}
+
+footer {
+    width: 100%;
+    background-color: rgb(55, 17, 90);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footerTitulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5vw;
+}
+
+.footerInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contacto {
+    display: flex;
+}
+
+.contacto>a {
+    margin: 2vh;
+}
+
+.icono {
+    margin: 1vh;
+    font-size: 5vh;
+}
+
+/* Pagina informacion principal */
+.moneda {
+    color: rgb(238, 187, 46);
+}
+
+.llave {
+    color: rgb(192, 190, 185);
+}
+
+.corazon {
+    color: rgb(194, 10, 10);
+}
+
+.bomba {
+    color: rgb(27, 24, 24);
+}
+
+.nada {
+    color: rgb(135, 152, 127);
+}
+
+
+/* Pagina con iconos */
+.iconos {
+    display: flex;
+    align-items: center;
+}
+
+.iconosImg {
+    margin-right: 1vw;
+    height: 4vw;
+}
+
+/* Pagina personajes */
+.cuadroExterno {
+    display: flex;
+}
+
+.cuadroInterno {
+    display: flex;
+}
+
+.cuadroInterno>div,
+.cuadroExterno>div {
+    border: 0.2vw solid black;
+    padding: 2vw;
+    min-width: 5vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cuadroExterno>div {
+    background-color: rgb(120, 86, 73)
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+    .iconosImg {
+        height: 5vw;
+    }
+
+    .cuadroInterno>div,
+    .cuadroExterno>div {
+        padding: 1vw 2vw 1vw 2vw;
+        max-width: 4vw;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    .closeContainer {
+        padding: 2vw;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .navegador {
+        flex-direction: column;
+        padding: 2vw;
+    }
+
+    .navegador>li {
+        margin: 0px 0px 3vh 0px;
+    }
+
+    .navbarMobile {
+        display: block;
+    }
+
+    .navbarPc {
+        display: none;
+    }
+
+    .menuBoton {
+        background-color: rgb(26, 20, 20);
+        padding: 1vw 2vw 1vw 2vw;
+        border: 0px;
+        border-radius: 10px;
+    }
+
+    .logoMobile {
+        width: 4vw;
+    }
+
+    header {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .logo {
+        width: 30vw;
+    }
+
+    .titulo {
+        font-size: 24px;
+    }
+
+    .cuadroInterno>div,
+    .cuadroExterno>div {
+        padding: 1vw 4vw 1vw 4vw;
+        max-width: 4vw;
+    }
+
+    .iconosImg {
+        height: 6vw;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    .contacto>a {
+        margin: 2vh;
+    }
+}
+
+@media screen and (min-width: 425px) and (max-width: 767px) {
+
+    .closeContainer {
+        padding: 2vw;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .navegador {
+        flex-direction: column;
+        padding: 2vw;
+    }
+
+    .navegador>li {
+        margin: 0px 0px 3vh 0px;
+    }
+
+    .menuBoton {
+        background-color: rgb(26, 20, 20);
+        padding: 1vw 3vw 1vw 3vw;
+        border: 0px;
+        border-radius: 30px;
+    }
+
+    .logoMobile {
+        width: 5vw;
+    }
+
+    .contenedorTitulo>a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 2vw;
+    }
+
+    .mainYPublicidad {
+        flex-direction: column;
+    }
+
+    aside {
+        margin: 2vh 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .navbarMobile {
+        display: block;
+    }
+
+    .navbarPc {
+        display: none;
+    }
+
+    header {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .logo {
+        width: 26vw;
+    }
+
+    .titulo {
+        font-size: 18px;
+    }
+
+    .cuadroInterno>div,
+    .cuadroExterno>div {
+        padding: 1vw 6vw 1vw 6vw;
+        max-width: 4vw;
+    }
+
+    .iconosImg {
+        height: 8vw;
+    }
+
+    .contenedorTitulo {
+        width: 65vw;
+    }
+
+    .anuncio1 {
+        width: 40vw;
+    }
+
+    .anuncio2 {
+        width: 40vw;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width:424px) {
+
+    .closeContainer {
+        padding: 3vw;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .navegador {
+        flex-direction: column;
+        padding: 3vw;
+    }
+
+    .navegador>li {
+        margin: 0px 0px 3vh 0px;
+    }
+
+    .menuBoton {
+        background-color: rgb(26, 20, 20);
+        padding: 1vw 5vw 1vw 5vw;
+        border: 0px;
+        border-radius: 30px;
+    }
+
+    .logoMobile {
+        width: 7vw;
+    }
+
+    .contenedorTitulo>a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 3vw;
+    }
+
+    .mainYPublicidad {
+        flex-direction: column;
+    }
+
+    aside {
+        margin: 2vh 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .navbarMobile {
+        display: block;
+    }
+
+    .navbarPc {
+        display: none;
+    }
+
+    header {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .logo {
+        width: 30vw;
+    }
+
+    .titulo {
+        font-size: 18px;
+    }
+
+    .cuadroInterno>div,
+    .cuadroExterno>div {
+        padding: 1vw 8.5vw 1vw 8.5vw;
+        max-width: 4vw;
+    }
+
+    .iconosImg {
+        height: 10vw;
+    }
+
+    .contenedorTitulo {
+        width: 65vw;
+    }
+
+    .anuncio1 {
+        width: 60vw;
+    }
+
+    .anuncio2 {
+        width: 70vw;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    .icono {
+        margin: 0.2vh;
+    }
+
+    .contacto>a {
+        margin: 0.5vh;
+    }
+}
